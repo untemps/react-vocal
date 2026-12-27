@@ -1,3 +1,5 @@
+## [2.0.31](https://github.com/untemps/react-vocal/compare/v2.0.30...v2.0.31) (2026-12-27)
+
 ## [2.0.30](https://github.com/untemps/react-vocal/compare/v2.0.29...v2.0.30) (2026-12-27)
 
 ## [2.0.29](https://github.com/untemps/react-vocal/compare/v2.0.28...v2.0.29) (2026-12-27)
